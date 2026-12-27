@@ -1,1 +1,64 @@
-<h1>Shakil Pharmacy</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakil Pharmacy — Online Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">Shakil<span>Pharmacy</span></div>
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="Search medicines, wellness, vitamins..." />
+      </div>
+      <button class="cart-btn" id="cartToggle">
+        Cart <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="categories" id="categoryBar">
+    <button class="cat-btn active" data-cat="all">All</button>
+    <button class="cat-btn" data-cat="medicines">Medicines</button>
+    <button class="cat-btn" data-cat="vitamins">Vitamins</button>
+    <button class="cat-btn" data-cat="skincare">Skincare</button>
+    <button class="cat-btn" data-cat="devices">Devices</button>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-tag">FAST DELIVERY</span>
+      <h1>Trusted Care, Every Day</h1>
+      <p>Animated Flipkart-style pharmacy storefront on GitHub Pages.</p>
+    </section>
+
+    <section class="section-head">
+      <h2>Top Pharmacy Deals</h2>
+      <span id="resultCount">0 items</span>
+    </section>
+
+    <section class="product-grid" id="productGrid"></section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="closeCart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">Place Demo Order</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
